@@ -1,0 +1,1752 @@
+[
+  {
+    "model": "core.price",
+    "pk": 1,
+    "fields": {
+      "product": 1,
+      "store": 1,
+      "price": "40.53",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 2,
+    "fields": {
+      "product": 1,
+      "store": 2,
+      "price": "33.36",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 3,
+    "fields": {
+      "product": 1,
+      "store": 3,
+      "price": "36.27",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 4,
+    "fields": {
+      "product": 1,
+      "store": 4,
+      "price": "35.67",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 5,
+    "fields": {
+      "product": 1,
+      "store": 5,
+      "price": "41.66",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 6,
+    "fields": {
+      "product": 2,
+      "store": 1,
+      "price": "34.22",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 7,
+    "fields": {
+      "product": 2,
+      "store": 2,
+      "price": "36.32",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 8,
+    "fields": {
+      "product": 2,
+      "store": 3,
+      "price": "28.47",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 9,
+    "fields": {
+      "product": 2,
+      "store": 4,
+      "price": "31.74",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 10,
+    "fields": {
+      "product": 2,
+      "store": 5,
+      "price": "27.92",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 11,
+    "fields": {
+      "product": 3,
+      "store": 1,
+      "price": "59.51",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 12,
+    "fields": {
+      "product": 3,
+      "store": 2,
+      "price": "65.1",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 13,
+    "fields": {
+      "product": 3,
+      "store": 3,
+      "price": "55.77",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 14,
+    "fields": {
+      "product": 3,
+      "store": 4,
+      "price": "59.13",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 15,
+    "fields": {
+      "product": 3,
+      "store": 5,
+      "price": "67.92",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 16,
+    "fields": {
+      "product": 4,
+      "store": 1,
+      "price": "45.61",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 17,
+    "fields": {
+      "product": 4,
+      "store": 2,
+      "price": "41.23",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 18,
+    "fields": {
+      "product": 4,
+      "store": 3,
+      "price": "46.21",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 19,
+    "fields": {
+      "product": 4,
+      "store": 4,
+      "price": "49.18",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 20,
+    "fields": {
+      "product": 4,
+      "store": 5,
+      "price": "38.34",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 21,
+    "fields": {
+      "product": 5,
+      "store": 1,
+      "price": "131.01",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 22,
+    "fields": {
+      "product": 5,
+      "store": 2,
+      "price": "127.13",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 23,
+    "fields": {
+      "product": 5,
+      "store": 3,
+      "price": "114.25",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 24,
+    "fields": {
+      "product": 5,
+      "store": 4,
+      "price": "107.6",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 25,
+    "fields": {
+      "product": 5,
+      "store": 5,
+      "price": "136.46",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 26,
+    "fields": {
+      "product": 6,
+      "store": 1,
+      "price": "80.83",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 27,
+    "fields": {
+      "product": 6,
+      "store": 2,
+      "price": "74.62",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 28,
+    "fields": {
+      "product": 6,
+      "store": 3,
+      "price": "74.72",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 29,
+    "fields": {
+      "product": 6,
+      "store": 4,
+      "price": "93.86",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 30,
+    "fields": {
+      "product": 6,
+      "store": 5,
+      "price": "87.65",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 31,
+    "fields": {
+      "product": 7,
+      "store": 1,
+      "price": "60.07",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 32,
+    "fields": {
+      "product": 7,
+      "store": 2,
+      "price": "58.79",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 33,
+    "fields": {
+      "product": 7,
+      "store": 3,
+      "price": "55.6",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 34,
+    "fields": {
+      "product": 7,
+      "store": 4,
+      "price": "62.81",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 35,
+    "fields": {
+      "product": 7,
+      "store": 5,
+      "price": "53.0",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 36,
+    "fields": {
+      "product": 8,
+      "store": 1,
+      "price": "15.23",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 37,
+    "fields": {
+      "product": 8,
+      "store": 2,
+      "price": "16.48",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 38,
+    "fields": {
+      "product": 8,
+      "store": 3,
+      "price": "15.53",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 39,
+    "fields": {
+      "product": 8,
+      "store": 4,
+      "price": "16.63",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 40,
+    "fields": {
+      "product": 8,
+      "store": 5,
+      "price": "15.35",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 41,
+    "fields": {
+      "product": 9,
+      "store": 1,
+      "price": "8.49",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 42,
+    "fields": {
+      "product": 9,
+      "store": 2,
+      "price": "6.91",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 43,
+    "fields": {
+      "product": 9,
+      "store": 3,
+      "price": "7.35",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 44,
+    "fields": {
+      "product": 9,
+      "store": 4,
+      "price": "7.49",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 45,
+    "fields": {
+      "product": 9,
+      "store": 5,
+      "price": "6.99",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 46,
+    "fields": {
+      "product": 10,
+      "store": 1,
+      "price": "6.9",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 47,
+    "fields": {
+      "product": 10,
+      "store": 2,
+      "price": "6.6",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 48,
+    "fields": {
+      "product": 10,
+      "store": 3,
+      "price": "7.0",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 49,
+    "fields": {
+      "product": 10,
+      "store": 4,
+      "price": "7.81",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 50,
+    "fields": {
+      "product": 10,
+      "store": 5,
+      "price": "7.2",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 51,
+    "fields": {
+      "product": 11,
+      "store": 1,
+      "price": "24.03",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 52,
+    "fields": {
+      "product": 11,
+      "store": 2,
+      "price": "22.82",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 53,
+    "fields": {
+      "product": 11,
+      "store": 3,
+      "price": "23.25",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 54,
+    "fields": {
+      "product": 11,
+      "store": 4,
+      "price": "28.27",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 55,
+    "fields": {
+      "product": 11,
+      "store": 5,
+      "price": "26.11",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 56,
+    "fields": {
+      "product": 12,
+      "store": 1,
+      "price": "20.65",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 57,
+    "fields": {
+      "product": 12,
+      "store": 2,
+      "price": "18.03",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 58,
+    "fields": {
+      "product": 12,
+      "store": 3,
+      "price": "21.37",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 59,
+    "fields": {
+      "product": 12,
+      "store": 4,
+      "price": "17.98",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 60,
+    "fields": {
+      "product": 12,
+      "store": 5,
+      "price": "19.28",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 61,
+    "fields": {
+      "product": 13,
+      "store": 1,
+      "price": "103.22",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 62,
+    "fields": {
+      "product": 13,
+      "store": 2,
+      "price": "93.78",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 63,
+    "fields": {
+      "product": 13,
+      "store": 3,
+      "price": "91.54",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 64,
+    "fields": {
+      "product": 13,
+      "store": 4,
+      "price": "94.98",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 65,
+    "fields": {
+      "product": 13,
+      "store": 5,
+      "price": "99.26",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 66,
+    "fields": {
+      "product": 14,
+      "store": 1,
+      "price": "13.53",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 67,
+    "fields": {
+      "product": 14,
+      "store": 2,
+      "price": "11.48",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 68,
+    "fields": {
+      "product": 14,
+      "store": 3,
+      "price": "10.75",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 69,
+    "fields": {
+      "product": 14,
+      "store": 4,
+      "price": "11.81",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 70,
+    "fields": {
+      "product": 14,
+      "store": 5,
+      "price": "11.63",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 71,
+    "fields": {
+      "product": 15,
+      "store": 1,
+      "price": "16.44",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 72,
+    "fields": {
+      "product": 15,
+      "store": 2,
+      "price": "20.39",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 73,
+    "fields": {
+      "product": 15,
+      "store": 3,
+      "price": "20.03",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 74,
+    "fields": {
+      "product": 15,
+      "store": 4,
+      "price": "17.0",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 75,
+    "fields": {
+      "product": 15,
+      "store": 5,
+      "price": "18.84",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 76,
+    "fields": {
+      "product": 16,
+      "store": 1,
+      "price": "10.66",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 77,
+    "fields": {
+      "product": 16,
+      "store": 2,
+      "price": "12.37",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 78,
+    "fields": {
+      "product": 16,
+      "store": 3,
+      "price": "10.86",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 79,
+    "fields": {
+      "product": 16,
+      "store": 4,
+      "price": "10.22",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 80,
+    "fields": {
+      "product": 16,
+      "store": 5,
+      "price": "10.16",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 81,
+    "fields": {
+      "product": 17,
+      "store": 1,
+      "price": "9.67",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 82,
+    "fields": {
+      "product": 17,
+      "store": 2,
+      "price": "8.82",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 83,
+    "fields": {
+      "product": 17,
+      "store": 3,
+      "price": "9.74",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 84,
+    "fields": {
+      "product": 17,
+      "store": 4,
+      "price": "10.63",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 85,
+    "fields": {
+      "product": 17,
+      "store": 5,
+      "price": "9.21",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 86,
+    "fields": {
+      "product": 18,
+      "store": 1,
+      "price": "9.16",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 87,
+    "fields": {
+      "product": 18,
+      "store": 2,
+      "price": "11.49",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 88,
+    "fields": {
+      "product": 18,
+      "store": 3,
+      "price": "10.03",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 89,
+    "fields": {
+      "product": 18,
+      "store": 4,
+      "price": "8.77",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 90,
+    "fields": {
+      "product": 18,
+      "store": 5,
+      "price": "8.64",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 91,
+    "fields": {
+      "product": 19,
+      "store": 1,
+      "price": "12.36",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 92,
+    "fields": {
+      "product": 19,
+      "store": 2,
+      "price": "14.54",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 93,
+    "fields": {
+      "product": 19,
+      "store": 3,
+      "price": "15.23",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 94,
+    "fields": {
+      "product": 19,
+      "store": 4,
+      "price": "13.67",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 95,
+    "fields": {
+      "product": 19,
+      "store": 5,
+      "price": "12.17",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 96,
+    "fields": {
+      "product": 20,
+      "store": 1,
+      "price": "4.82",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 97,
+    "fields": {
+      "product": 20,
+      "store": 2,
+      "price": "5.74",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 98,
+    "fields": {
+      "product": 20,
+      "store": 3,
+      "price": "5.04",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 99,
+    "fields": {
+      "product": 20,
+      "store": 4,
+      "price": "5.71",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 100,
+    "fields": {
+      "product": 20,
+      "store": 5,
+      "price": "5.54",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 101,
+    "fields": {
+      "product": 21,
+      "store": 1,
+      "price": "3.84",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 102,
+    "fields": {
+      "product": 21,
+      "store": 2,
+      "price": "4.8",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 103,
+    "fields": {
+      "product": 21,
+      "store": 3,
+      "price": "4.75",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 104,
+    "fields": {
+      "product": 21,
+      "store": 4,
+      "price": "4.55",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 105,
+    "fields": {
+      "product": 21,
+      "store": 5,
+      "price": "4.19",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 106,
+    "fields": {
+      "product": 22,
+      "store": 1,
+      "price": "4.17",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 107,
+    "fields": {
+      "product": 22,
+      "store": 2,
+      "price": "3.53",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 108,
+    "fields": {
+      "product": 22,
+      "store": 3,
+      "price": "3.92",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 109,
+    "fields": {
+      "product": 22,
+      "store": 4,
+      "price": "3.94",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 110,
+    "fields": {
+      "product": 22,
+      "store": 5,
+      "price": "4.54",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 111,
+    "fields": {
+      "product": 23,
+      "store": 1,
+      "price": "13.35",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 112,
+    "fields": {
+      "product": 23,
+      "store": 2,
+      "price": "11.15",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 113,
+    "fields": {
+      "product": 23,
+      "store": 3,
+      "price": "12.0",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 114,
+    "fields": {
+      "product": 23,
+      "store": 4,
+      "price": "10.84",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 115,
+    "fields": {
+      "product": 23,
+      "store": 5,
+      "price": "13.49",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 116,
+    "fields": {
+      "product": 24,
+      "store": 1,
+      "price": "8.89",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 117,
+    "fields": {
+      "product": 24,
+      "store": 2,
+      "price": "7.52",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 118,
+    "fields": {
+      "product": 24,
+      "store": 3,
+      "price": "8.33",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 119,
+    "fields": {
+      "product": 24,
+      "store": 4,
+      "price": "8.26",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 120,
+    "fields": {
+      "product": 24,
+      "store": 5,
+      "price": "7.17",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 121,
+    "fields": {
+      "product": 25,
+      "store": 1,
+      "price": "3.78",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 122,
+    "fields": {
+      "product": 25,
+      "store": 2,
+      "price": "3.54",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 123,
+    "fields": {
+      "product": 25,
+      "store": 3,
+      "price": "3.79",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 124,
+    "fields": {
+      "product": 25,
+      "store": 4,
+      "price": "3.53",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 125,
+    "fields": {
+      "product": 25,
+      "store": 5,
+      "price": "2.98",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 126,
+    "fields": {
+      "product": 26,
+      "store": 1,
+      "price": "20.84",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 127,
+    "fields": {
+      "product": 26,
+      "store": 2,
+      "price": "18.83",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 128,
+    "fields": {
+      "product": 26,
+      "store": 3,
+      "price": "24.83",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 129,
+    "fields": {
+      "product": 26,
+      "store": 4,
+      "price": "24.5",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 130,
+    "fields": {
+      "product": 26,
+      "store": 5,
+      "price": "24.19",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 131,
+    "fields": {
+      "product": 27,
+      "store": 1,
+      "price": "8.48",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 132,
+    "fields": {
+      "product": 27,
+      "store": 2,
+      "price": "7.81",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 133,
+    "fields": {
+      "product": 27,
+      "store": 3,
+      "price": "10.02",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 134,
+    "fields": {
+      "product": 27,
+      "store": 4,
+      "price": "10.21",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 135,
+    "fields": {
+      "product": 27,
+      "store": 5,
+      "price": "7.88",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 136,
+    "fields": {
+      "product": 28,
+      "store": 1,
+      "price": "7.47",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 137,
+    "fields": {
+      "product": 28,
+      "store": 2,
+      "price": "6.53",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 138,
+    "fields": {
+      "product": 28,
+      "store": 3,
+      "price": "8.09",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 139,
+    "fields": {
+      "product": 28,
+      "store": 4,
+      "price": "8.1",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 140,
+    "fields": {
+      "product": 28,
+      "store": 5,
+      "price": "6.66",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 141,
+    "fields": {
+      "product": 29,
+      "store": 1,
+      "price": "39.7",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 142,
+    "fields": {
+      "product": 29,
+      "store": 2,
+      "price": "40.6",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 143,
+    "fields": {
+      "product": 29,
+      "store": 3,
+      "price": "37.18",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 144,
+    "fields": {
+      "product": 29,
+      "store": 4,
+      "price": "44.47",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 145,
+    "fields": {
+      "product": 29,
+      "store": 5,
+      "price": "39.08",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 146,
+    "fields": {
+      "product": 30,
+      "store": 1,
+      "price": "63.95",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 147,
+    "fields": {
+      "product": 30,
+      "store": 2,
+      "price": "70.83",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 148,
+    "fields": {
+      "product": 30,
+      "store": 3,
+      "price": "74.83",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 149,
+    "fields": {
+      "product": 30,
+      "store": 4,
+      "price": "63.72",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 150,
+    "fields": {
+      "product": 30,
+      "store": 5,
+      "price": "66.05",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 151,
+    "fields": {
+      "product": 31,
+      "store": 1,
+      "price": "97.63",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 152,
+    "fields": {
+      "product": 31,
+      "store": 2,
+      "price": "88.82",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 153,
+    "fields": {
+      "product": 31,
+      "store": 3,
+      "price": "83.42",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 154,
+    "fields": {
+      "product": 31,
+      "store": 4,
+      "price": "85.45",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 155,
+    "fields": {
+      "product": 31,
+      "store": 5,
+      "price": "75.34",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 156,
+    "fields": {
+      "product": 32,
+      "store": 1,
+      "price": "55.04",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 157,
+    "fields": {
+      "product": 32,
+      "store": 2,
+      "price": "57.09",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 158,
+    "fields": {
+      "product": 32,
+      "store": 3,
+      "price": "61.59",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 159,
+    "fields": {
+      "product": 32,
+      "store": 4,
+      "price": "55.14",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 160,
+    "fields": {
+      "product": 32,
+      "store": 5,
+      "price": "54.96",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 161,
+    "fields": {
+      "product": 33,
+      "store": 1,
+      "price": "95.84",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 162,
+    "fields": {
+      "product": 33,
+      "store": 2,
+      "price": "114.33",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 163,
+    "fields": {
+      "product": 33,
+      "store": 3,
+      "price": "101.06",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 164,
+    "fields": {
+      "product": 33,
+      "store": 4,
+      "price": "123.38",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 165,
+    "fields": {
+      "product": 33,
+      "store": 5,
+      "price": "121.87",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 166,
+    "fields": {
+      "product": 34,
+      "store": 1,
+      "price": "1.74",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 167,
+    "fields": {
+      "product": 34,
+      "store": 2,
+      "price": "1.84",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 168,
+    "fields": {
+      "product": 34,
+      "store": 3,
+      "price": "2.1",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 169,
+    "fields": {
+      "product": 34,
+      "store": 4,
+      "price": "1.83",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 170,
+    "fields": {
+      "product": 34,
+      "store": 5,
+      "price": "1.78",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 171,
+    "fields": {
+      "product": 35,
+      "store": 1,
+      "price": "169.6",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 172,
+    "fields": {
+      "product": 35,
+      "store": 2,
+      "price": "153.2",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 173,
+    "fields": {
+      "product": 35,
+      "store": 3,
+      "price": "148.77",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 174,
+    "fields": {
+      "product": 35,
+      "store": 4,
+      "price": "162.81",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "core.price",
+    "pk": 175,
+    "fields": {
+      "product": 35,
+      "store": 5,
+      "price": "163.84",
+      "updated_at": "2026-12-09T12:00:00Z"
+    }
+  }
+]

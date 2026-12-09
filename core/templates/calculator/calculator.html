@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Калькулятор КБЖУ — FoodWay{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'core/css/pages/calculator.css' %}">
+{% endblock %}
+
+{% block content %}
+<section class="container section">
+    <h1 class="section__title">Калькулятор КБЖУ и ИМТ</h1>
+
+    <form class="calc-card" method="post" id="calc-form" novalidate>
+        {% csrf_token %}
+
+        {% if form.non_field_errors %}
+            <div class="alert alert--error">{{ form.non_field_errors }}</div>
+        {% endif %}
+
+        <div class="calc-steps">
+            <span class="calc-step calc-step--active" data-step="1">Шаг 1 · Ваши данные</span>
+            <span class="calc-step" data-step="2">Шаг 2 · Образ жизни</span>
+        </div>
+
+        <div class="alert alert--warning calc-hint" id="calc-hint" role="alert" hidden></div>
+
+        <fieldset class="calc-step-panel" data-panel="1">
+            <div class="field">
+                <label>{{ form.gender.label }}</label>
+                <div class="radio-row">{{ form.gender }}</div>
+                {% for e in form.gender.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+            </div>
+
+            <div class="form-grid form-grid--3">
+                <div class="field">
+                    <label for="{{ form.age.id_for_label }}">{{ form.age.label }}</label>
+                    {{ form.age }}
+                    {% for e in form.age.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+                </div>
+                <div class="field">
+                    <label for="{{ form.height.id_for_label }}">{{ form.height.label }}</label>
+                    {{ form.height }}
+                    {% for e in form.height.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+                </div>
+                <div class="field">
+                    <label for="{{ form.weight.id_for_label }}">{{ form.weight.label }}</label>
+                    {{ form.weight }}
+                    {% for e in form.weight.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+                </div>
+            </div>
+
+            <div class="calc-actions">
+                <button type="button" class="btn btn--primary" data-next="2">Далее →</button>
+            </div>
+        </fieldset>
+
+        <fieldset class="calc-step-panel" data-panel="2" hidden>
+            <div class="field">
+                <label>{{ form.activity.label }}</label>
+                <div class="radio-col">{{ form.activity }}</div>
+                {% for e in form.activity.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+            </div>
+
+            <div class="field">
+                <label>{{ form.goal.label }}</label>
+                <div class="radio-row">{{ form.goal }}</div>
+                {% for e in form.goal.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+            </div>
+
+            <div class="calc-actions">
+                <button type="button" class="btn btn--ghost" data-back="1">← Назад</button>
+                <button type="submit" class="btn btn--accent">Рассчитать</button>
+            </div>
+        </fieldset>
+    </form>
+</section>
+{% endblock %}
+
+{% block extra_js %}
+<script src="{% static 'core/js/calculator.js' %}"></script>
+{% endblock %}

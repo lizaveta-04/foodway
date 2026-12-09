@@ -1,0 +1,15 @@
+# Секреты
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Собранная статика
+/staticfiles/
+
+# Загруженные медиа (содержимое не в git, структура папок — да)
+media/dishes/*
+media/avatars/*
+!media/dishes/.gitkeep
+!media/avatars/.gitkeep

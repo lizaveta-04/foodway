@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Блюда — FoodWay{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'core/css/pages/home.css' %}">
+{% endblock %}
+
+{% block content %}
+<section class="container section">
+    <h1 class="section__title">Блюда</h1>
+
+    <div class="filters">
+        <div class="filter-chips">
+            <a class="chip {% if not current_category %}chip--active{% endif %}"
+               href="{% url 'core:dish_list' %}?sort={{ current_sort }}">Все</a>
+            {% for code, label in categories %}
+                <a class="chip {% if current_category == code %}chip--active{% endif %}"
+                   href="{% url 'core:dish_list' %}?category={{ code }}&sort={{ current_sort }}">{{ label }}</a>
+            {% endfor %}
+        </div>
+
+        <form class="sort-form" method="get">
+            {% if current_category %}<input type="hidden" name="category" value="{{ current_category }}">{% endif %}
+            <label for="sort">Сортировка:</label>
+            <select name="sort" id="sort">
+                <option value="new" {% if current_sort == 'new' %}selected{% endif %}>Сначала новые</option>
+                <option value="popular" {% if current_sort == 'popular' %}selected{% endif %}>Популярные</option>
+                <option value="likes" {% if current_sort == 'likes' %}selected{% endif %}>По лайкам</option>
+                <option value="cal_low" {% if current_sort == 'cal_low' %}selected{% endif %}>Калорийность ↑</option>
+                <option value="cal_high" {% if current_sort == 'cal_high' %}selected{% endif %}>Калорийность ↓</option>
+            </select>
+            <button type="submit" class="btn btn--ghost btn--sm">Применить</button>
+        </form>
+    </div>
+
+    {% if dishes %}
+        <div class="dish-grid">
+            {% for dish in dishes %}
+                {% include "partials/dish_card.html" %}
+            {% endfor %}
+        </div>
+    {% else %}
+        <p class="text-muted">Блюда не найдены.</p>
+    {% endif %}
+</section>
+{% endblock %}

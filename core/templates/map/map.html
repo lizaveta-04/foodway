@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Карта и корзина — FoodWay{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'core/css/pages/map.css' %}">
+{% endblock %}
+
+{% block content %}
+<section class="container section map-page">
+    <h1 class="section__title">Карта магазинов</h1>
+
+    {% if not products %}
+        <div class="alert alert--warning">
+            Корзина пуста: сначала рассчитайте рацион в
+            <a href="{% url 'core:calculator' %}">калькуляторе</a>.
+        </div>
+    {% endif %}
+
+    <div class="map-layout">
+        <!-- Левая панель управления (30%) -->
+        <aside class="map-panel">
+            <form method="post" action="{% url 'core:map' %}" id="address-form" class="map-panel__address">
+                {% csrf_token %}
+                <div class="field">
+                    <label for="id_address">Ваш адрес</label>
+                    <input type="text" name="address" id="id_address"
+                           value="{{ form.address.value|default:'' }}"
+                           placeholder="ул. Ленина, 5">
+                </div>
+                <button type="submit" class="btn btn--primary btn--block">Найти магазины</button>
+            </form>
+
+            <div class="map-basket">
+                <h2 class="map-basket__title">Продукты</h2>
+                {% if products %}
+                    <ul class="basket-list" id="basket-list">
+                        {% for p in products %}
+                            <li class="basket-item">
+                                <label>
+                                    <input type="checkbox" class="basket-check"
+                                           data-id="{{ p.id }}" data-amount="{{ p.amount }}" checked>
+                                    <span>{{ p.name }}</span>
+                                    <span class="basket-item__amount">{{ p.amount }}{{ p.unit }}</span>
+                                </label>
+                            </li>
+                        {% endfor %}
+                    </ul>
+                {% else %}
+                    <p class="text-muted">Нет продуктов для расчёта.</p>
+                {% endif %}
+            </div>
+
+            <div class="map-stores" id="stores-panel" hidden>
+                <h2 class="map-basket__title">Магазины</h2>
+                <p class="map-offline-notice" id="map-notice" hidden></p>
+                <ul class="store-list" id="store-list"></ul>
+            </div>
+        </aside>
+
+        <!-- Карта (70%) -->
+        <div class="map-canvas">
+            {% if maps_api_key %}
+                <div id="ymap" class="map-canvas__map"></div>
+            {% else %}
+                <div class="map-canvas__offline">
+                    <p><strong>Карта недоступна без ключа Яндекс.Карт</strong></p>
+                    <p>Магазины и примерные цены корзины показаны в панели слева.</p>
+                </div>
+            {% endif %}
+        </div>
+    </div>
+</section>
+
+{{ map_config|json_script:"map-config" }}
+{% endblock %}
+
+{% block extra_js %}
+{% if maps_api_key %}
+<script src="https://api-maps.yandex.ru/2.1/?apikey={{ maps_api_key }}&amp;lang=ru_RU"></script>
+{% endif %}
+<script>
+    window.MAP_CSRF = "{{ csrf_token }}";
+</script>
+<script src="{% static 'core/js/map.js' %}"></script>
+{% endblock %}

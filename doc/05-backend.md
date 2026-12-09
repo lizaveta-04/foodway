@@ -26,6 +26,7 @@ urlpatterns = [
 | 3 | `/dish/<int:pk>/` | `dish_detail` | GET | Все | `dish_detail` |
 | 4 | `/dish/<int:pk>/like/` | `dish_like` | POST | Автор. | `dish_like` (JSON) |
 | 5 | `/dish/<int:pk>/review/` | `dish_review` | POST | Автор. | `dish_review` |
+| 5a | `/dish/<int:pk>/add-to-recipe/` | `recipe_add_dish` | POST | Автор. | `recipe_add_dish` |
 | 6 | `/register/` | `register` | GET/POST | Гость | `register` |
 | 7 | `/login/` | `login` | GET/POST | Гость | `login_view` |
 | 8 | `/logout/` | `logout` | POST | Автор. | `logout_view` |
@@ -36,6 +37,7 @@ urlpatterns = [
 | 13 | `/profile/my-dishes/<int:pk>/edit/` | `dish_edit` | GET/POST | Автор.* | `dish_edit` |
 | 14 | `/profile/my-dishes/<int:pk>/delete/` | `dish_delete` | POST | Автор.* | `dish_delete` |
 | 15 | `/profile/my-recipe/` | `my_recipe` | GET | Автор. | `my_recipe` |
+| 15a | `/profile/my-recipe/item/<int:item_id>/remove/` | `recipe_remove_item` | POST | Автор. | `recipe_remove_item` |
 | 16 | `/calculator/` | `calculator` | GET/POST | Автор. | `calculator` |
 | 17 | `/calculator/result/` | `calculator_result` | POST | Автор. | `calculator_result` |
 | 18 | `/calculator/result/save/` | `recipe_save` | POST | Автор. | `recipe_save` |
@@ -57,6 +59,11 @@ urlpatterns = [
 - **`dish_detail`** — `get_object_or_404(Dish)`, prefetch ингредиентов и отзывов. Контекст: блюдо, отзывы, `is_liked` для текущего пользователя. Шаблон `dish_detail.html`.
 - **`dish_like`** — POST, `@require_POST`. Вызывает `toggle_like(user, dish)`; возвращает `JsonResponse({'liked': bool, 'count': int})`.
 - **`dish_review`** — POST, форма `ReviewForm`; при успехе — редирект на страницу блюда с якорем отзывов.
+- **`recipe_add_dish`** — POST (кнопка «Добавить в рацион» на странице блюда).
+  Добавляет блюдо в рацион пользователя **на сегодня** (`DailyRecipe` за
+  `date.today()`, при отсутствии — создаётся; цели из последнего расчёта или
+  профиля). Повторное добавление того же блюда — сообщение без дубля.
+  Редирект на `my_recipe`.
 
 ### 2.2 Аутентификация
 - **`register`** — `UserCreationForm`-наследник (`RegisterForm`). Гость создаёт аккаунт, автологин, редирект на профиль.
@@ -71,7 +78,12 @@ urlpatterns = [
 - **`dish_edit` / `dish_delete`** — только свои блюда (`author=user`).
 
 ### 2.4 Рацион
-- **`my_recipe`** — последний `DailyRecipe` пользователя или актуальный расчёт. Если есть сохранённый — показать; иначе подсказать перейти в калькулятор. Шаблон `profile/my_recipe.html`.
+- **`my_recipe`** — рацион пользователя на текущую дату (`DailyRecipe` +
+  `DailyRecipeItem`); если на сегодня нет — последний сохранённый; иначе
+  подсказка. Показывает фактические итоги КБЖУ по блюдам, цель и кнопки
+  «Убрать»/«Пересчитать»/«Купить продукты». Шаблон `profile/my_recipe.html`.
+- **`recipe_remove_item`** — POST, удаляет слот из своего рациона (только
+  владелец: `recipe__user=request.user`). Редирект на `my_recipe`.
 
 ### 2.5 Калькулятор
 - **`calculator`** — GET: форма с подстановкой данных профиля (если заполнены). POST: валидация, редирект на `calculator_result` через сессию (см. §2.5.1).
@@ -83,7 +95,9 @@ urlpatterns = [
 (JSON-сериализуемый dict). Это позволяет:
 - не светить физиологические данные в URL;
 - кнопке «Купить продукты» передать список продуктов на `/map`;
-- кнопке «Сохранить рацион» взять рацион из сессии.
+- кнопке «Сохранить рацион» взять рацион из сессии;
+- при ручном добавлении блюда («Добавить в рацион») подставить цели КБЖУ
+  в создаваемый `DailyRecipe` (`calc.targets`).
 
 ### 2.6 Карта
 - **`map_view`** — GET: форма адреса (подстановка из профиля) + список продуктов

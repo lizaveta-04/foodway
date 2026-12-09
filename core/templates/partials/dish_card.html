@@ -1,0 +1,31 @@
+{% load static %}
+<article class="dish-card">
+    <a class="dish-card__media" href="{% url 'core:dish_detail' dish.pk %}">
+        {% if dish.photo %}
+            <img class="dish-card__img" src="{{ dish.photo.url }}" alt="{{ dish.name }}">
+        {% else %}
+            <img class="dish-card__img" src="{% static 'core/images/placeholders/dish.svg' %}" alt="{{ dish.name }}">
+        {% endif %}
+    </a>
+    <div class="dish-card__body">
+        <h3 class="dish-card__title">
+            <a href="{% url 'core:dish_detail' dish.pk %}">{{ dish.name }}</a>
+        </h3>
+        <div class="macro-row">
+            <span class="macro-badge macro-badge--cal">{{ dish.calories }} ккал</span>
+            <span class="macro-badge macro-badge--protein">Б {{ dish.protein }}</span>
+            <span class="macro-badge macro-badge--fat">Ж {{ dish.fat }}</span>
+            <span class="macro-badge macro-badge--carbs">У {{ dish.carbs }}</span>
+        </div>
+    </div>
+    <div class="dish-card__footer">
+        <span class="dish-stat">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            {{ dish.likes_count }}
+        </span>
+        <span class="dish-stat">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            {{ dish.reviews_count }}
+        </span>
+    </div>
+</article>

@@ -1,0 +1,25 @@
+[
+  {
+    "model": "core.user",
+    "pk": 2,
+    "fields": {
+      "email": "maria@test.ru",
+      "first_name": "Мария",
+      "last_name": "Иванова",
+      "password": "pbkdf2_sha256$720000$8Ae1a9lWAcL08JIKpFXHMD$/7isCh0I3StB+HVV2pKr6yMe1jRuIGhVzcZqRaic7Hg=",
+      "address": "Москва, ул. Тверская, 12",
+      "weight": "65.00",
+      "height": "168.0",
+      "gender": "F",
+      "age": 25,
+      "activity": "L1",
+      "goal": "MAINT",
+      "is_active": true,
+      "is_staff": false,
+      "is_superuser": false,
+      "date_joined": "2026-01-01T00:00:00Z",
+      "groups": [],
+      "user_permissions": []
+    }
+  }
+]

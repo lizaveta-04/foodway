@@ -1,0 +1,97 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}{% if dish %}Редактирование блюда{% else %}Добавить блюдо{% endif %} — FoodWay{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'core/css/pages/profile.css' %}">
+{% endblock %}
+
+{% block content %}
+<section class="container section">
+    <a class="back-link" href="{% url 'core:my_dishes' %}">← Назад к моим блюдам</a>
+    <h1 class="section__title">{% if dish %}Редактирование блюда{% else %}Добавить блюдо{% endif %}</h1>
+
+    <form class="dish-form" method="post" enctype="multipart/form-data" novalidate>
+        {% csrf_token %}
+
+        <div class="dish-form__layout">
+            <div class="field field--photo">
+                <label for="{{ form.photo.id_for_label }}">Фото блюда</label>
+                {{ form.photo }}
+                {% for e in form.photo.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+            </div>
+
+            <div class="dish-form__fields">
+                <div class="field">
+                    <label for="{{ form.name.id_for_label }}">Название</label>
+                    {{ form.name }}
+                    {% for e in form.name.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+                </div>
+
+                <div class="field">
+                    <label for="{{ form.category.id_for_label }}">Категория</label>
+                    {{ form.category }}
+                    {% for e in form.category.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+                </div>
+            </div>
+        </div>
+
+        <h2 class="profile-form__subtitle">КБЖУ на порцию</h2>
+        <div class="form-grid form-grid--4">
+            <div class="field">
+                <label for="{{ form.calories.id_for_label }}">Ккал</label>
+                {{ form.calories }}
+                {% for e in form.calories.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+            </div>
+            <div class="field">
+                <label for="{{ form.protein.id_for_label }}">Белки, г</label>
+                {{ form.protein }}
+                {% for e in form.protein.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+            </div>
+            <div class="field">
+                <label for="{{ form.fat.id_for_label }}">Жиры, г</label>
+                {{ form.fat }}
+                {% for e in form.fat.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+            </div>
+            <div class="field">
+                <label for="{{ form.carbs.id_for_label }}">Углеводы, г</label>
+                {{ form.carbs }}
+                {% for e in form.carbs.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+            </div>
+        </div>
+
+        <h2 class="profile-form__subtitle">Ингредиенты</h2>
+        <div class="ingredients" id="ingredients">
+            {{ formset.management_form }}
+            {% for f in formset %}
+                <div class="ingredient-row formset-row">
+                    {{ f.id }}
+                    <div class="ingredient-row__product">{{ f.product }}</div>
+                    <div class="ingredient-row__amount">{{ f.amount }}</div>
+                    <label class="ingredient-row__delete">
+                        {{ f.DELETE }} <span>удалить</span>
+                    </label>
+                </div>
+            {% endfor %}
+        </div>
+        <button type="button" class="btn btn--ghost btn--sm" id="add-ingredient">+ Добавить продукт</button>
+
+        <h2 class="profile-form__subtitle">Состав / приготовление</h2>
+        <div class="field">
+            <label for="{{ form.composition.id_for_label }}">Состав</label>
+            {{ form.composition }}
+            {% for e in form.composition.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+        </div>
+
+        <div class="form-actions">
+            <button type="submit" class="btn btn--primary">Сохранить</button>
+            <a class="btn btn--ghost" href="{% url 'core:my_dishes' %}">Отмена</a>
+        </div>
+    </form>
+</section>
+{% endblock %}
+
+{% block extra_js %}
+<script src="{% static 'core/js/add_dish.js' %}"></script>
+{% endblock %}

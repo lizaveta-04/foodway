@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Маршрут до магазина — FoodWay{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'core/css/pages/map.css' %}">
+{% endblock %}
+
+{% block content %}
+<section class="container section">
+    <a class="back-link" href="{% url 'core:map' %}">← Назад к карте</a>
+
+    <div class="route-bar">
+        <div class="route-bar__info">
+            <span class="route-bar__label">Маршрут</span>
+            <span class="route-bar__addr">{{ address|default:"Адрес не указан" }}</span>
+            <span class="route-bar__arrow">→</span>
+            <span class="route-bar__store">{{ store.chain }} · {{ store.name }}</span>
+        </div>
+        <div class="route-bar__meta">
+            <span class="route-bar__address">{{ store.address }}</span>
+            <span id="route-distance" hidden></span>
+            <span id="route-time" hidden></span>
+            {% if total is not None %}
+                <span class="route-bar__total">Корзина: ~{{ total|floatformat:0 }} ₽</span>
+            {% endif %}
+        </div>
+    </div>
+
+    <p class="route-note" id="route-note" hidden></p>
+
+    <div class="map-canvas map-canvas--full">
+        {% if maps_api_key and user_lat and user_lng %}
+            <div id="ymap-route" class="map-canvas__map"></div>
+        {% else %}
+            <div class="map-canvas__offline">
+                <p><strong>Маршрут недоступен без ключа Яндекс.Карт или адреса</strong></p>
+                <p>Магазин: {{ store.name }}, {{ store.address }}</p>
+            </div>
+        {% endif %}
+    </div>
+</section>
+{% endblock %}
+
+{% block extra_js %}
+{% if maps_api_key and user_lat and user_lng %}
+{% load l10n %}
+<script src="https://api-maps.yandex.ru/2.1/?apikey={{ maps_api_key }}&amp;lang=ru_RU"></script>
+<script>
+    window.ROUTE_DATA = {
+        userLat: {{ user_lat|unlocalize }},
+        userLng: {{ user_lng|unlocalize }},
+        storeLat: {{ store.lat|unlocalize }},
+        storeLng: {{ store.lng|unlocalize }},
+        storeName: "{{ store.name|escapejs }}",
+        storeAddress: "{{ store.address|escapejs }}"
+    };
+</script>
+<script src="{% static 'core/js/map.js' %}"></script>
+{% endif %}
+{% endblock %}

@@ -42,8 +42,8 @@ DailyRecipe 1───< DailyRecipeItem >───1 Dish
 | `height` | `DecimalField(max_digits=5, dp=1, null, blank)` | numeric(5,1) | — | Рост, см |
 | `gender` | `CharField(choices=Gender, blank=True)` | varchar(1) | — | М/Ж |
 | `age` | `PositiveSmallIntegerField(null, blank)` | smallint | — | Возраст |
-| `activity` | `CharField(choices=Activity, blank=True)` | varchar(2) | — | Уровень активности |
-| `goal` | `CharField(choices=Goal, blank=True)` | varchar(2) | — | Цель |
+| `activity` | `CharField(choices=Activity, blank=True)` | varchar(4) | — | Уровень активности |
+| `goal` | `CharField(choices=Goal, blank=True)` | varchar(5) | — | Цель |
 | `is_staff`, `is_active`, `date_joined` | служебные Django | — | — | Права/статус |
 
 `REQUIRED_FIELDS = ['first_name', 'last_name']` (email — `USERNAME_FIELD`).
@@ -225,6 +225,7 @@ DailyRecipe 1───< DailyRecipeItem >───1 Dish
 | `products.json` | Справочник продуктов | ~30 продуктов |
 | `dishes.json` | Блюда от разработчиков (`is_author_recipe=True`) | по 3 на категорию → 18 блюд |
 | `stores.json` | Магазины (5 сетей) с координатами | 5 магазинов |
+| `users.json` | Демо-аккаунт пользователя (`maria@test.ru`) | 1 пользователь |
 | `prices.json` | Цены (product × store) | ~150 записей (30 × 5) |
 
 Пример записи продукта:

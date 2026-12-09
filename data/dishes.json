@@ -1,0 +1,99 @@
+[
+  {"model": "core.user", "pk": 1, "fields": {"email": "developer@foodway.local", "first_name": "Команда", "last_name": "FoodWay", "password": "!", "address": "", "weight": null, "height": null, "gender": "", "age": null, "activity": "", "goal": "", "is_active": true, "is_staff": false, "is_superuser": false, "date_joined": "2026-01-01T00:00:00Z", "groups": [], "user_permissions": []}},
+
+  {"model": "core.dish", "pk": 1, "fields": {"name": "Овсянка с ягодами и мёдом", "photo": "dishes/placeholder.jpg", "category": "BREAKFAST", "calories": 320, "protein": 12, "fat": 8, "carbs": 52, "composition": "1. Залейте овсяные хлопья молоком и варите 5 минут.\n2. Добавьте ягоды и мёд, перемешайте.", "author": 1, "is_author_recipe": true, "created_at": "2026-01-02T09:00:00Z"}},
+  {"model": "core.dish", "pk": 2, "fields": {"name": "Омлет с овощами", "photo": "dishes/placeholder.jpg", "category": "BREAKFAST", "calories": 280, "protein": 18, "fat": 18, "carbs": 10, "composition": "1. Взбейте яйца с молоком.\n2. Обжарьте помидор, залейте яйцами, готовьте под крышкой.", "author": 1, "is_author_recipe": true, "created_at": "2026-01-02T09:05:00Z"}},
+  {"model": "core.dish", "pk": 3, "fields": {"name": "Творожная запеканка", "photo": "dishes/placeholder.jpg", "category": "BREAKFAST", "calories": 350, "protein": 25, "fat": 12, "carbs": 38, "composition": "1. Смешайте творог, яйцо, хлопья и мёд.\n2. Запекайте 25 минут при 180°C.", "author": 1, "is_author_recipe": true, "created_at": "2026-01-02T09:10:00Z"}},
+  {"model": "core.dish", "pk": 4, "fields": {"name": "Курица с рисом и овощами", "photo": "dishes/placeholder.jpg", "category": "LUNCH", "calories": 520, "protein": 42, "fat": 15, "carbs": 58, "composition": "1. Отварите рис.\n2. Обжарьте курицу с морковью и луком, добавьте рис.", "author": 1, "is_author_recipe": true, "created_at": "2026-01-02T12:00:00Z"}},
+  {"model": "core.dish", "pk": 5, "fields": {"name": "Гречка с говядиной", "photo": "dishes/placeholder.jpg", "category": "LUNCH", "calories": 480, "protein": 35, "fat": 18, "carbs": 45, "composition": "1. Отварите гречку.\n2. Обжарьте говядину с луком, соедините с гречкой.", "author": 1, "is_author_recipe": true, "created_at": "2026-01-02T12:05:00Z"}},
+  {"model": "core.dish", "pk": 6, "fields": {"name": "Рис с тунцом и овощами", "photo": "dishes/placeholder.jpg", "category": "LUNCH", "calories": 450, "protein": 32, "fat": 12, "carbs": 52, "composition": "1. Отварите бурый рис.\n2. Добавьте тунец, огурец и помидор, перемешайте.", "author": 1, "is_author_recipe": true, "created_at": "2026-01-02T12:10:00Z"}},
+  {"model": "core.dish", "pk": 7, "fields": {"name": "Салат с тунцом", "photo": "dishes/placeholder.jpg", "category": "DINNER", "calories": 380, "protein": 35, "fat": 12, "carbs": 28, "composition": "1. Нашинкуйте капусту, нарежьте овощи.\n2. Добавьте тунец и яйцо, заправьте маслом.", "author": 1, "is_author_recipe": true, "created_at": "2026-01-02T18:00:00Z"}},
+  {"model": "core.dish", "pk": 8, "fields": {"name": "Запечённая треска с брокколи", "photo": "dishes/placeholder.jpg", "category": "DINNER", "calories": 320, "protein": 40, "fat": 10, "carbs": 15, "composition": "1. Выложите треску и брокколи на противень.\n2. Сбрызните маслом и запекайте 20 минут при 200°C.", "author": 1, "is_author_recipe": true, "created_at": "2026-01-02T18:05:00Z"}},
+  {"model": "core.dish", "pk": 9, "fields": {"name": "Индейка с овощами", "photo": "dishes/placeholder.jpg", "category": "DINNER", "calories": 360, "protein": 38, "fat": 12, "carbs": 22, "composition": "1. Обжарьте индейку.\n2. Добавьте капусту и морковь, тушите 15 минут.", "author": 1, "is_author_recipe": true, "created_at": "2026-01-02T18:10:00Z"}},
+  {"model": "core.dish", "pk": 10, "fields": {"name": "Йогурт с ягодами", "photo": "dishes/placeholder.jpg", "category": "SNACK", "calories": 180, "protein": 10, "fat": 5, "carbs": 22, "composition": "1. Выложите йогурт в миску.\n2. Добавьте ягоды.", "author": 1, "is_author_recipe": true, "created_at": "2026-01-02T15:00:00Z"}},
+  {"model": "core.dish", "pk": 11, "fields": {"name": "Творог с бананом", "photo": "dishes/placeholder.jpg", "category": "SNACK", "calories": 220, "protein": 18, "fat": 6, "carbs": 24, "composition": "1. Смешайте творог с нарезанным бананом.", "author": 1, "is_author_recipe": true, "created_at": "2026-01-02T15:05:00Z"}},
+  {"model": "core.dish", "pk": 12, "fields": {"name": "Яблоко с орехами", "photo": "dishes/placeholder.jpg", "category": "SNACK", "calories": 200, "protein": 5, "fat": 12, "carbs": 18, "composition": "1. Нарежьте яблоко.\n2. Посыпьте измельчёнными орехами.", "author": 1, "is_author_recipe": true, "created_at": "2026-01-02T15:10:00Z"}},
+  {"model": "core.dish", "pk": 13, "fields": {"name": "Кефирный смузи", "photo": "dishes/placeholder.jpg", "category": "DRINK", "calories": 150, "protein": 8, "fat": 4, "carbs": 20, "composition": "1. Взбейте кефир с бананом в блендере.", "author": 1, "is_author_recipe": true, "created_at": "2026-01-02T10:00:00Z"}},
+  {"model": "core.dish", "pk": 14, "fields": {"name": "Ягодный смузи", "photo": "dishes/placeholder.jpg", "category": "DRINK", "calories": 140, "protein": 5, "fat": 3, "carbs": 24, "composition": "1. Взбейте молоко, ягоды и мёд в блендере.", "author": 1, "is_author_recipe": true, "created_at": "2026-01-02T10:05:00Z"}},
+  {"model": "core.dish", "pk": 15, "fields": {"name": "Травяной чай с мёдом", "photo": "dishes/placeholder.jpg", "category": "DRINK", "calories": 60, "protein": 0, "fat": 0, "carbs": 16, "composition": "1. Заварите травяной чай.\n2. Добавьте мёд.", "author": 1, "is_author_recipe": true, "created_at": "2026-01-02T10:10:00Z"}},
+  {"model": "core.dish", "pk": 16, "fields": {"name": "Фруктовый салат", "photo": "dishes/placeholder.jpg", "category": "DESSERT", "calories": 120, "protein": 2, "fat": 1, "carbs": 28, "composition": "1. Нарежьте банан и яблоко.\n2. Добавьте ягоды, перемешайте.", "author": 1, "is_author_recipe": true, "created_at": "2026-01-02T16:00:00Z"}},
+  {"model": "core.dish", "pk": 17, "fields": {"name": "Творожный десерт с ягодами", "photo": "dishes/placeholder.jpg", "category": "DESSERT", "calories": 200, "protein": 16, "fat": 8, "carbs": 18, "composition": "1. Разомните творог с мёдом.\n2. Добавьте ягоды.", "author": 1, "is_author_recipe": true, "created_at": "2026-01-02T16:05:00Z"}},
+  {"model": "core.dish", "pk": 18, "fields": {"name": "Запечённое яблоко с мёдом", "photo": "dishes/placeholder.jpg", "category": "DESSERT", "calories": 160, "protein": 1, "fat": 3, "carbs": 32, "composition": "1. Выньте сердцевину яблока, добавьте мёд и орехи.\n2. Запекайте 20 минут при 180°C.", "author": 1, "is_author_recipe": true, "created_at": "2026-01-02T16:10:00Z"}},
+
+  {"model": "core.ingredientitem", "pk": 1, "fields": {"dish": 1, "product": 17, "amount": 60}},
+  {"model": "core.ingredientitem", "pk": 2, "fields": {"dish": 1, "product": 9, "amount": 150}},
+  {"model": "core.ingredientitem", "pk": 3, "fields": {"dish": 1, "product": 29, "amount": 50}},
+  {"model": "core.ingredientitem", "pk": 4, "fields": {"dish": 1, "product": 32, "amount": 15}},
+
+  {"model": "core.ingredientitem", "pk": 5, "fields": {"dish": 2, "product": 8, "amount": 150}},
+  {"model": "core.ingredientitem", "pk": 6, "fields": {"dish": 2, "product": 9, "amount": 30}},
+  {"model": "core.ingredientitem", "pk": 7, "fields": {"dish": 2, "product": 23, "amount": 60}},
+  {"model": "core.ingredientitem", "pk": 8, "fields": {"dish": 2, "product": 30, "amount": 10}},
+
+  {"model": "core.ingredientitem", "pk": 9, "fields": {"dish": 3, "product": 11, "amount": 200}},
+  {"model": "core.ingredientitem", "pk": 10, "fields": {"dish": 3, "product": 8, "amount": 50}},
+  {"model": "core.ingredientitem", "pk": 11, "fields": {"dish": 3, "product": 17, "amount": 30}},
+  {"model": "core.ingredientitem", "pk": 12, "fields": {"dish": 3, "product": 32, "amount": 20}},
+
+  {"model": "core.ingredientitem", "pk": 13, "fields": {"dish": 4, "product": 1, "amount": 200}},
+  {"model": "core.ingredientitem", "pk": 14, "fields": {"dish": 4, "product": 14, "amount": 80}},
+  {"model": "core.ingredientitem", "pk": 15, "fields": {"dish": 4, "product": 21, "amount": 50}},
+  {"model": "core.ingredientitem", "pk": 16, "fields": {"dish": 4, "product": 22, "amount": 30}},
+  {"model": "core.ingredientitem", "pk": 17, "fields": {"dish": 4, "product": 30, "amount": 10}},
+
+  {"model": "core.ingredientitem", "pk": 18, "fields": {"dish": 5, "product": 16, "amount": 80}},
+  {"model": "core.ingredientitem", "pk": 19, "fields": {"dish": 5, "product": 3, "amount": 150}},
+  {"model": "core.ingredientitem", "pk": 20, "fields": {"dish": 5, "product": 22, "amount": 30}},
+  {"model": "core.ingredientitem", "pk": 21, "fields": {"dish": 5, "product": 31, "amount": 10}},
+
+  {"model": "core.ingredientitem", "pk": 22, "fields": {"dish": 6, "product": 15, "amount": 80}},
+  {"model": "core.ingredientitem", "pk": 23, "fields": {"dish": 6, "product": 6, "amount": 100}},
+  {"model": "core.ingredientitem", "pk": 24, "fields": {"dish": 6, "product": 24, "amount": 60}},
+  {"model": "core.ingredientitem", "pk": 25, "fields": {"dish": 6, "product": 23, "amount": 60}},
+
+  {"model": "core.ingredientitem", "pk": 26, "fields": {"dish": 7, "product": 6, "amount": 120}},
+  {"model": "core.ingredientitem", "pk": 27, "fields": {"dish": 7, "product": 8, "amount": 50}},
+  {"model": "core.ingredientitem", "pk": 28, "fields": {"dish": 7, "product": 24, "amount": 60}},
+  {"model": "core.ingredientitem", "pk": 29, "fields": {"dish": 7, "product": 23, "amount": 60}},
+  {"model": "core.ingredientitem", "pk": 30, "fields": {"dish": 7, "product": 25, "amount": 50}},
+  {"model": "core.ingredientitem", "pk": 31, "fields": {"dish": 7, "product": 30, "amount": 10}},
+
+  {"model": "core.ingredientitem", "pk": 32, "fields": {"dish": 8, "product": 7, "amount": 200}},
+  {"model": "core.ingredientitem", "pk": 33, "fields": {"dish": 8, "product": 26, "amount": 150}},
+  {"model": "core.ingredientitem", "pk": 34, "fields": {"dish": 8, "product": 30, "amount": 10}},
+
+  {"model": "core.ingredientitem", "pk": 35, "fields": {"dish": 9, "product": 4, "amount": 180}},
+  {"model": "core.ingredientitem", "pk": 36, "fields": {"dish": 9, "product": 25, "amount": 100}},
+  {"model": "core.ingredientitem", "pk": 37, "fields": {"dish": 9, "product": 21, "amount": 60}},
+  {"model": "core.ingredientitem", "pk": 38, "fields": {"dish": 9, "product": 30, "amount": 10}},
+
+  {"model": "core.ingredientitem", "pk": 39, "fields": {"dish": 10, "product": 12, "amount": 150}},
+  {"model": "core.ingredientitem", "pk": 40, "fields": {"dish": 10, "product": 29, "amount": 60}},
+
+  {"model": "core.ingredientitem", "pk": 41, "fields": {"dish": 11, "product": 11, "amount": 150}},
+  {"model": "core.ingredientitem", "pk": 42, "fields": {"dish": 11, "product": 27, "amount": 100}},
+
+  {"model": "core.ingredientitem", "pk": 43, "fields": {"dish": 12, "product": 28, "amount": 150}},
+  {"model": "core.ingredientitem", "pk": 44, "fields": {"dish": 12, "product": 33, "amount": 20}},
+
+  {"model": "core.ingredientitem", "pk": 45, "fields": {"dish": 13, "product": 10, "amount": 200}},
+  {"model": "core.ingredientitem", "pk": 46, "fields": {"dish": 13, "product": 27, "amount": 80}},
+
+  {"model": "core.ingredientitem", "pk": 47, "fields": {"dish": 14, "product": 9, "amount": 150}},
+  {"model": "core.ingredientitem", "pk": 48, "fields": {"dish": 14, "product": 29, "amount": 80}},
+  {"model": "core.ingredientitem", "pk": 49, "fields": {"dish": 14, "product": 32, "amount": 10}},
+
+  {"model": "core.ingredientitem", "pk": 50, "fields": {"dish": 15, "product": 32, "amount": 20}},
+
+  {"model": "core.ingredientitem", "pk": 51, "fields": {"dish": 16, "product": 27, "amount": 80}},
+  {"model": "core.ingredientitem", "pk": 52, "fields": {"dish": 16, "product": 28, "amount": 80}},
+  {"model": "core.ingredientitem", "pk": 53, "fields": {"dish": 16, "product": 29, "amount": 40}},
+
+  {"model": "core.ingredientitem", "pk": 54, "fields": {"dish": 17, "product": 11, "amount": 150}},
+  {"model": "core.ingredientitem", "pk": 55, "fields": {"dish": 17, "product": 29, "amount": 50}},
+  {"model": "core.ingredientitem", "pk": 56, "fields": {"dish": 17, "product": 32, "amount": 10}},
+
+  {"model": "core.ingredientitem", "pk": 57, "fields": {"dish": 18, "product": 28, "amount": 180}},
+  {"model": "core.ingredientitem", "pk": 58, "fields": {"dish": 18, "product": 32, "amount": 20}},
+  {"model": "core.ingredientitem", "pk": 59, "fields": {"dish": 18, "product": 33, "amount": 10}}
+]

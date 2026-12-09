@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+
+{% block title %}Регистрация — FoodWay{% endblock %}
+
+{% block content %}
+<section class="auth-section">
+    <div class="auth-card">
+        <h1 class="auth-card__title">Регистрация</h1>
+
+        <form method="post" novalidate>
+            {% csrf_token %}
+
+            {% if form.non_field_errors %}
+                <div class="alert alert--error">{{ form.non_field_errors }}</div>
+            {% endif %}
+
+            <div class="field">
+                <label for="{{ form.last_name.id_for_label }}">{{ form.last_name.label }}</label>
+                {{ form.last_name }}
+                {% for e in form.last_name.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+            </div>
+
+            <div class="field">
+                <label for="{{ form.first_name.id_for_label }}">{{ form.first_name.label }}</label>
+                {{ form.first_name }}
+                {% for e in form.first_name.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+            </div>
+
+            <div class="field">
+                <label for="{{ form.email.id_for_label }}">{{ form.email.label }}</label>
+                {{ form.email }}
+                {% for e in form.email.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+            </div>
+
+            <div class="field">
+                <label for="{{ form.password1.id_for_label }}">Пароль</label>
+                {{ form.password1 }}
+                {% for e in form.password1.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+            </div>
+
+            <div class="field">
+                <label for="{{ form.password2.id_for_label }}">Повтор пароля</label>
+                {{ form.password2 }}
+                {% for e in form.password2.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+            </div>
+
+            <button type="submit" class="btn btn--accent btn--block">Зарегистрироваться</button>
+        </form>
+
+        <p class="auth-card__alt">Уже есть аккаунт? <a href="{% url 'core:login' %}">Войти</a></p>
+    </div>
+</section>
+{% endblock %}

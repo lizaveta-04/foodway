@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}FoodWay — здоровое питание{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'core/css/pages/home.css' %}">
+{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="container hero__inner">
+        <h1 class="hero__title">Здоровое питание начинается с одного шага</h1>
+        <p class="hero__subtitle">
+            Рассчитай норму КБЖУ и получи персональный рацион на день
+        </p>
+        <div class="hero__actions">
+            <a class="btn btn--accent" href="{% url 'core:calculator' %}">Рассчитать КБЖУ</a>
+            <a class="btn btn--ghost" href="{% url 'core:dish_list' %}">Смотреть блюда</a>
+        </div>
+    </div>
+</section>
+
+<section class="container section">
+    <h2 class="section__title">Популярные блюда</h2>
+    {% if dishes %}
+        <div class="dish-grid">
+            {% for dish in dishes %}
+                {% include "partials/dish_card.html" %}
+            {% endfor %}
+        </div>
+        <div class="section__more">
+            <a class="btn btn--primary" href="{% url 'core:dish_list' %}">Показать все блюда</a>
+        </div>
+    {% else %}
+        <p class="text-muted">Пока нет блюд в каталоге.</p>
+    {% endif %}
+</section>
+{% endblock %}

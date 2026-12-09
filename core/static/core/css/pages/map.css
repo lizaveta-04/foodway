@@ -1,0 +1,253 @@
+/* map.css — карта и корзина (doc/06-frontend.md §8.10–8.11) */
+
+/* Двухпанельный layout: панель 30% + карта 70% */
+.map-layout {
+    display: grid;
+    grid-template-columns: 30% 1fr;
+    gap: var(--gap);
+    align-items: start;
+}
+
+.map-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background: var(--color-surface);
+    border-radius: var(--radius-lg);
+    padding: 20px;
+    box-shadow: var(--shadow-sm);
+    max-height: calc(100vh - 160px);
+    overflow-y: auto;
+}
+
+.map-panel__address .btn { margin-top: 4px; }
+
+.map-basket__title {
+    font-family: var(--font-head);
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.basket-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.basket-item label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.basket-item input[type="checkbox"] { width: auto; }
+
+.basket-item__amount {
+    margin-left: auto;
+    color: var(--color-text-muted);
+    font-family: var(--font-mono);
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+/* Список магазинов */
+.store-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.store-card {
+    background: #fff;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 12px 14px;
+    box-shadow: var(--shadow-sm);
+}
+
+.store-card--cheapest {
+    border-color: var(--color-success);
+    box-shadow: 0 0 0 1px var(--color-success) inset;
+}
+
+.store-card__head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+}
+
+.store-card__name {
+    font-family: var(--font-head);
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.store-card__distance {
+    margin-left: auto;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--color-text-muted);
+    white-space: nowrap;
+}
+
+.store-card__address {
+    font-size: 13px;
+    color: var(--color-text-muted);
+    margin-bottom: 8px;
+}
+
+.store-card__foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.store-card__total {
+    font-family: var(--font-mono);
+    font-weight: 500;
+    color: var(--color-primary-dark);
+}
+
+.store-card__route {
+    font-size: 14px;
+    color: var(--color-primary);
+}
+
+.store-card__note {
+    margin-top: 6px;
+    font-size: 12px;
+    color: var(--color-warning);
+}
+
+/* Бейдж «выгодно» */
+.badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: var(--radius-sm);
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.badge--success {
+    background: var(--color-primary-light);
+    color: var(--color-success);
+}
+
+/* Карта */
+.map-canvas {
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    background: #ECEFF1;
+    min-height: 560px;
+    position: relative;
+}
+
+.map-canvas__map {
+    width: 100%;
+    height: 100%;
+    min-height: 560px;
+}
+
+.map-canvas--full {
+    height: 70vh;
+    min-height: 520px;
+}
+
+.map-canvas__offline {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 100%;
+    min-height: 560px;
+    padding: 32px;
+    text-align: center;
+    color: var(--color-text-muted);
+    background-image: repeating-linear-gradient(
+        45deg,
+        #ECEFF1,
+        #ECEFF1 12px,
+        #E3E7EA 12px,
+        #E3E7EA 24px
+    );
+}
+
+.map-offline-notice {
+    margin: 0 0 10px;
+    font-size: 13px;
+    color: var(--color-warning);
+}
+
+/* Плашка маршрута */
+.route-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: var(--color-surface);
+    border-radius: var(--radius-md);
+    padding: 16px 20px;
+    margin: 16px 0 var(--gap);
+    box-shadow: var(--shadow-sm);
+}
+
+.route-bar__info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+}
+
+.route-bar__label {
+    font-family: var(--font-head);
+    font-weight: 600;
+    color: var(--color-primary-dark);
+}
+
+.route-bar__arrow { color: var(--color-text-muted); }
+
+.route-bar__meta {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 14px;
+    color: var(--color-text-muted);
+}
+
+.route-bar__total {
+    font-family: var(--font-mono);
+    color: var(--color-primary-dark);
+    font-weight: 500;
+}
+
+.route-note {
+    margin: -8px 0 var(--gap);
+    font-size: 13px;
+    color: var(--color-warning);
+}
+
+/* Адаптив: узкие экраны — панель над картой */
+@media (max-width: 900px) {
+    .map-layout {
+        grid-template-columns: 1fr;
+    }
+    .map-panel {
+        max-height: none;
+    }
+    .map-canvas,
+    .map-canvas__map,
+    .map-canvas__offline {
+        min-height: 420px;
+    }
+}

@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Мои блюда — FoodWay{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'core/css/pages/profile.css' %}">
+{% endblock %}
+
+{% block content %}
+<section class="container section">
+    {% include "profile/_header.html" %}
+
+    <div class="profile-panel">
+        <div class="profile-panel__head">
+            <h2>Мои блюда ({{ dishes|length }})</h2>
+            <a class="btn btn--accent" href="{% url 'core:dish_add' %}">+ Добавить блюдо</a>
+        </div>
+
+        {% if dishes %}
+            <div class="my-dishes-list">
+                {% for dish in dishes %}
+                    <div class="my-dish-row">
+                        <div class="my-dish-row__media">
+                            {% if dish.photo %}
+                                <img src="{{ dish.photo.url }}" alt="{{ dish.name }}">
+                            {% else %}
+                                <img src="{% static 'core/images/placeholders/dish.svg' %}" alt="{{ dish.name }}">
+                            {% endif %}
+                        </div>
+                        <div class="my-dish-row__info">
+                            <h3><a href="{% url 'core:dish_detail' dish.pk %}">{{ dish.name }}</a></h3>
+                            <p class="text-muted">{{ dish.get_category_display }}</p>
+                            <div class="macro-row">
+                                <span class="macro-badge macro-badge--cal">{{ dish.calories }} ккал</span>
+                                <span class="macro-badge macro-badge--protein">Б {{ dish.protein }}</span>
+                                <span class="macro-badge macro-badge--fat">Ж {{ dish.fat }}</span>
+                                <span class="macro-badge macro-badge--carbs">У {{ dish.carbs }}</span>
+                            </div>
+                        </div>
+                        <div class="my-dish-row__actions">
+                            <a class="btn btn--ghost btn--sm" href="{% url 'core:dish_edit' dish.pk %}">Изменить</a>
+                            <form method="post" action="{% url 'core:dish_delete' dish.pk %}"
+                                  onsubmit="return confirm('Удалить блюдо «{{ dish.name }}»?');">
+                                {% csrf_token %}
+                                <button type="submit" class="btn btn--danger btn--sm">Удалить</button>
+                            </form>
+                        </div>
+                    </div>
+                {% endfor %}
+            </div>
+        {% else %}
+            <div class="empty-state">
+                <p>У вас пока нет своих блюд.</p>
+                <a class="btn btn--accent" href="{% url 'core:dish_add' %}">Добавить первое блюдо</a>
+            </div>
+        {% endif %}
+    </div>
+</section>
+{% endblock %}

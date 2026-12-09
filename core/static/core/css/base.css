@@ -1,0 +1,160 @@
+/* base.css — переменные, reset, типографика, layout (doc/06-frontend.md) */
+
+:root {
+    /* Палитра (doc/06 §2) */
+    --color-primary: #2E7D32;
+    --color-primary-dark: #1B5E20;
+    --color-primary-light: #E8F5E9;
+    --color-accent: #FF9800;
+    --color-accent-dark: #F57C00;
+    --color-bg: #FFFFFF;
+    --color-surface: #F5F5F5;
+    --color-text: #212121;
+    --color-text-muted: #757575;
+    --color-border: #E0E0E0;
+    --color-success: #43A047;
+    --color-warning: #FB8C00;
+    --color-danger: #E53935;
+
+    /* Сетки и отступы (doc/06 §5) */
+    --container: 1200px;
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, .08);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, .10);
+    --gap: 24px;
+
+    /* Шрифты (doc/06 §3) */
+    --font-head: "Montserrat", sans-serif;
+    --font-body: "Inter", sans-serif;
+    --font-mono: "JetBrains Mono", monospace;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-body);
+    color: var(--color-text);
+    background: var(--color-bg);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-head);
+    line-height: 1.2;
+    margin: 0 0 .5em;
+}
+
+h1 { font-size: 36px; font-weight: 700; }
+h2 { font-size: 28px; font-weight: 600; }
+h3 { font-size: 22px; font-weight: 600; }
+
+a { color: var(--color-primary); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Фокус-стиль для всех интерактивных элементов (doc/06 §11) */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+    border-radius: var(--radius-sm);
+}
+
+img { max-width: 100%; display: block; }
+
+.container {
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.text-muted { color: var(--color-text-muted); }
+
+/* Layout: шапка / контент / подвал */
+.site-main { flex: 1 0 auto; }
+
+/* Шапка (doc/06 §7) */
+.site-header {
+    background: var(--color-primary-dark);
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.site-header__inner {
+    display: flex;
+    align-items: center;
+    gap: var(--gap);
+    height: 64px;
+}
+
+.site-logo {
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: 22px;
+    color: #fff;
+}
+.site-logo:hover { text-decoration: none; }
+
+.site-nav {
+    display: flex;
+    gap: 24px;
+    margin-left: auto;
+}
+.site-nav a { color: #fff; }
+.site-nav a:hover { text-decoration: none; opacity: .85; }
+
+.site-actions { display: flex; gap: 12px; }
+
+/* Подвал */
+.site-footer {
+    background: var(--color-primary-dark);
+    color: #fff;
+    flex-shrink: 0;
+    margin-top: 48px;
+}
+.site-footer__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 24px;
+    padding-bottom: 24px;
+    gap: 16px;
+}
+.site-footer a { color: #fff; }
+.site-footer__note { color: rgba(255, 255, 255, .7); font-size: 13px; margin: 0; }
+
+/* Hero главной (doc/06 §8.1) */
+.hero {
+    background: linear-gradient(rgba(27, 94, 32, .55), rgba(27, 94, 32, .55));
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    min-height: 360px;
+    display: flex;
+    align-items: center;
+}
+.hero__title { color: #fff; max-width: 720px; }
+.hero__subtitle { font-size: 18px; max-width: 640px; }
+.hero__actions { display: flex; gap: 16px; margin-top: 24px; }
+
+.section { padding-top: 48px; padding-bottom: 8px; }
+.section__title { margin-bottom: 24px; }

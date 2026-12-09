@@ -59,7 +59,7 @@ WORKDIR /app
 
 # Системные зависимости для psycopg и Pillow
 RUN apt-get update && apt-get install -y --no-install-recommends \
-    libpq build-essential libjpeg zlib1g-dev \
+    libpq-dev build-essential libjpeg-dev zlib1g-dev \
     && rm -rf /var/lib/apt/lists/*
 
 COPY requirements.txt .
@@ -101,7 +101,7 @@ services:
     env_file: .env
     command: >
       sh -c "python manage.py migrate &&
-             python manage.py loaddata data/*.json &&
+             python manage.py loaddata data/products.json data/stores.json data/dishes.json data/users.json data/prices.json &&
              python manage.py runserver 0.0.0.0:8000"
     volumes:
       - .:/app
@@ -115,6 +115,14 @@ services:
 volumes:
   postgres_data:
 ```
+
+> Порядок фикстур важен: `products` и `stores` должны загружаться до `prices`
+> (у `Price` есть внешние ключи на продукт и магазин). Поэтому используется
+> явный список файлов, а не glob `data/*.json`, который сортируется по
+> алфавиту и загружал `dishes`/`prices` раньше `products`/`stores`, что на
+> чистой базе давало ошибку внешнего ключа. `users` загружается после `dishes`
+> (блюда-фикстуры несут своего автора `developer@foodway.local`), а
+> `data/users.json` добавляет демо-аккаунт `maria@test.ru`.
 
 > Для разработки используется `runserver`. Для «боевого» запуска (если
 > потребуется) — заменить `command` на `gunicorn foodway.wsgi:application`
@@ -212,7 +220,7 @@ docker compose exec web python manage.py createsuperuser
 | Перезапустить без пересборки | `docker compose up` |
 | Пересобрать образ | `docker compose up --build` |
 | Миграции после правки моделей | `docker compose exec web python manage.py makemigrations core` → `migrate` |
-| Перезагрузить фикстуры | `docker compose exec web python manage.py loaddata data/*.json` |
+| Перезагрузить фикстуры | `docker compose exec web python manage.py loaddata data/products.json data/stores.json data/dishes.json data/users.json data/prices.json` |
 | Shell Django | `docker compose exec web python manage.py shell` |
 | Остановить | `docker compose down` |
 | Остановить и удалить данные БД | `docker compose down -v` (осторожно!) |

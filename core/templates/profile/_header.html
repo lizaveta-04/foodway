@@ -1,0 +1,41 @@
+{# Переиспользуемая шапка профиля + навигация по табам (doc/06 §8.6) #}
+<div class="profile-card">
+    <div class="profile-card__avatar">
+        {% if user.photo %}
+            <img class="avatar avatar--lg" src="{{ user.photo.url }}" alt="Аватар">
+        {% else %}
+            <span class="avatar avatar--lg avatar--initials">
+                {{ user.first_name|first }}{{ user.last_name|first }}
+            </span>
+        {% endif %}
+    </div>
+    <div class="profile-card__info">
+        <h1 class="profile-card__name">{{ user.full_name }}</h1>
+        <p class="text-muted">{{ user.email }}</p>
+
+        {% if user.weight or user.height or user.age %}
+            <p class="profile-card__params">
+                {% if user.weight %}Вес {{ user.weight|floatformat }} кг{% endif %}
+                {% if user.height %} · Рост {{ user.height|floatformat }} см{% endif %}
+                {% if user.age %} · {{ user.age }} лет{% endif %}
+                {% if user.get_gender_display %} · {{ user.get_gender_display }}{% endif %}
+            </p>
+        {% else %}
+            <p class="text-muted">Параметры тела пока не заполнены.</p>
+        {% endif %}
+
+        {% if user.address %}
+            <p class="text-muted">Адрес: {{ user.address }}</p>
+        {% endif %}
+    </div>
+    <div class="profile-card__actions">
+        <a class="btn btn--ghost" href="{% url 'core:profile_edit' %}">Редактировать профиль</a>
+    </div>
+</div>
+
+<nav class="tabs">
+    <a class="tab {% if active_tab == 'dishes' %}tab--active{% endif %}"
+       href="{% url 'core:profile' %}">Мои блюда</a>
+    <a class="tab {% if active_tab == 'recipe' %}tab--active{% endif %}"
+       href="{% url 'core:my_recipe' %}">Мой рацион</a>
+</nav>

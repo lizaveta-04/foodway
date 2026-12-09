@@ -1,0 +1,62 @@
+[
+  {
+    "model": "core.store",
+    "pk": 1,
+    "fields": {
+      "yandex_org_id": "",
+      "name": "Пятёрочка на Тверской",
+      "chain": "Пятёрочка",
+      "address": "ул. Тверская, 12",
+      "lat": "55.764000",
+      "lng": "37.605000"
+    }
+  },
+  {
+    "model": "core.store",
+    "pk": 2,
+    "fields": {
+      "yandex_org_id": "",
+      "name": "Магнит на Арбате",
+      "chain": "Магнит",
+      "address": "ул. Арбат, 25",
+      "lat": "55.750000",
+      "lng": "37.596000"
+    }
+  },
+  {
+    "model": "core.store",
+    "pk": 3,
+    "fields": {
+      "yandex_org_id": "",
+      "name": "Перекрёсток Ленинский",
+      "chain": "Перекрёсток",
+      "address": "Ленинский пр-т, 10",
+      "lat": "55.720000",
+      "lng": "37.595000"
+    }
+  },
+  {
+    "model": "core.store",
+    "pk": 4,
+    "fields": {
+      "yandex_org_id": "",
+      "name": "Лента на Мира",
+      "chain": "Лента",
+      "address": "просп. Мира, 100",
+      "lat": "55.800000",
+      "lng": "37.633000"
+    }
+  },
+  {
+    "model": "core.store",
+    "pk": 5,
+    "fields": {
+      "yandex_org_id": "",
+      "name": "ВкусВилл Пятницкая",
+      "chain": "ВкусВилл",
+      "address": "ул. Пятницкая, 5",
+      "lat": "55.740000",
+      "lng": "37.627000"
+    }
+  }
+]

@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Редактирование профиля — FoodWay{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'core/css/pages/profile.css' %}">
+{% endblock %}
+
+{% block content %}
+<section class="container section">
+    <a class="back-link" href="{% url 'core:profile' %}">← Назад в профиль</a>
+    <h1 class="section__title">Редактирование профиля</h1>
+
+    <form class="profile-form" method="post" enctype="multipart/form-data" novalidate>
+        {% csrf_token %}
+
+        <div class="form-grid">
+            <div class="field">
+                <label for="{{ form.last_name.id_for_label }}">Фамилия</label>
+                {{ form.last_name }}
+                {% for e in form.last_name.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+            </div>
+            <div class="field">
+                <label for="{{ form.first_name.id_for_label }}">Имя</label>
+                {{ form.first_name }}
+                {% for e in form.first_name.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+            </div>
+        </div>
+
+        <div class="field">
+            <label for="{{ form.photo.id_for_label }}">Фото профиля</label>
+            {{ form.photo }}
+            {% for e in form.photo.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+        </div>
+
+        <div class="field">
+            <label for="{{ form.address.id_for_label }}">Адрес (для карты)</label>
+            {{ form.address }}
+            {% for e in form.address.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+        </div>
+
+        <h2 class="profile-form__subtitle">Параметры тела</h2>
+        <div class="form-grid form-grid--3">
+            <div class="field">
+                <label for="{{ form.weight.id_for_label }}">Вес, кг</label>
+                {{ form.weight }}
+                {% for e in form.weight.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+            </div>
+            <div class="field">
+                <label for="{{ form.height.id_for_label }}">Рост, см</label>
+                {{ form.height }}
+                {% for e in form.height.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+            </div>
+            <div class="field">
+                <label for="{{ form.age.id_for_label }}">Возраст</label>
+                {{ form.age }}
+                {% for e in form.age.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+            </div>
+        </div>
+
+        <div class="form-grid form-grid--3">
+            <div class="field">
+                <label for="{{ form.gender.id_for_label }}">Пол</label>
+                {{ form.gender }}
+                {% for e in form.gender.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+            </div>
+            <div class="field">
+                <label for="{{ form.activity.id_for_label }}">Активность</label>
+                {{ form.activity }}
+                {% for e in form.activity.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+            </div>
+            <div class="field">
+                <label for="{{ form.goal.id_for_label }}">Цель</label>
+                {{ form.goal }}
+                {% for e in form.goal.errors %}<span class="field__error">{{ e }}</span>{% endfor %}
+            </div>
+        </div>
+
+        <div class="form-actions">
+            <button type="submit" class="btn btn--primary">Сохранить</button>
+            <a class="btn btn--ghost" href="{% url 'core:profile' %}">Отмена</a>
+        </div>
+    </form>
+</section>
+{% endblock %}

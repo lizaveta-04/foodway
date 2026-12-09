@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Результат расчёта — FoodWay{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'core/css/pages/calculator.css' %}">
+{% endblock %}
+
+{% block content %}
+<section class="container section">
+    <a class="back-link" href="{% url 'core:calculator' %}">← Пересчитать</a>
+
+    <div class="result-card">
+        <div class="result-bmi result-bmi--{{ result.bmi_tone }}">
+            <span class="result-bmi__value">{{ result.bmi }}</span>
+            <span class="result-bmi__label">ИМТ · {{ result.bmi_status }}</span>
+        </div>
+        <p class="result-advice">{{ result.advice }}</p>
+
+        <h2 class="result-subtitle">Суточная норма</h2>
+        <div class="macro-row macro-row--lg">
+            <div class="macro-box macro-box--cal">
+                <span class="macro-box__value">{{ result.calories }}</span>
+                <span class="macro-box__label">Ккал</span>
+            </div>
+            <div class="macro-box macro-box--protein">
+                <span class="macro-box__value">{{ result.protein }}</span>
+                <span class="macro-box__label">Белки, г</span>
+            </div>
+            <div class="macro-box macro-box--fat">
+                <span class="macro-box__value">{{ result.fat }}</span>
+                <span class="macro-box__label">Жиры, г</span>
+            </div>
+            <div class="macro-box macro-box--carbs">
+                <span class="macro-box__value">{{ result.carbs }}</span>
+                <span class="macro-box__label">Углеводы, г</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="result-recipe">
+        <h2 class="result-subtitle">🍽 Ваш рацион на день</h2>
+
+        {% if recipe.slots %}
+            {% for slot in recipe.slots %}
+                <div class="meal-slot">
+                    <div class="meal-slot__head">
+                        <span class="meal-slot__cat">{{ slot.category_label }}</span>
+                        {% if slot.approximate %}<span class="meal-slot__approx">~ приблизительное совпадение</span>{% endif %}
+                    </div>
+                    <div class="meal-slot__body">
+                        <a class="meal-slot__dish" href="{% url 'core:dish_detail' slot.dish.pk %}">
+                            {{ slot.dish.name }}
+                        </a>
+                        <span class="meal-slot__cal">{{ slot.dish.calories }} ккал</span>
+                    </div>
+                    <div class="meal-slot__macros">
+                        Б {{ slot.dish.protein }} · Ж {{ slot.dish.fat }} · У {{ slot.dish.carbs }}
+                    </div>
+                </div>
+            {% endfor %}
+
+            <div class="recipe-totals">
+                <span>Итого:</span>
+                <strong>{{ recipe.totals.calories }} ккал</strong>
+                <span>· Б {{ recipe.totals.protein }}</span>
+                <span>· Ж {{ recipe.totals.fat }}</span>
+                <span>· У {{ recipe.totals.carbs }}</span>
+            </div>
+
+            <div class="result-actions">
+                <form method="post" action="{% url 'core:recipe_save' %}">
+                    {% csrf_token %}
+                    <button type="submit" class="btn btn--primary">Сохранить рацион</button>
+                </form>
+                <a class="btn btn--accent" href="{% url 'core:map' %}">🗺 Купить продукты →</a>
+            </div>
+        {% else %}
+            <p class="text-muted">Не удалось подобрать блюда. Добавьте блюда в каталог.</p>
+        {% endif %}
+    </div>
+
+    <p class="disclaimer">
+        Расчёты носят рекомендательный характер и не заменяют консультацию врача.
+    </p>
+</section>
+{% endblock %}

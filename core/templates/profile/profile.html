@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Профиль — FoodWay{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'core/css/pages/profile.css' %}">
+{% endblock %}
+
+{% block content %}
+<section class="container section">
+    {% include "profile/_header.html" %}
+
+    <div class="profile-panel">
+        <div class="profile-panel__head">
+            <h2>Мои блюда ({{ dishes_total }})</h2>
+            <a class="btn btn--accent" href="{% url 'core:dish_add' %}">+ Добавить блюдо</a>
+        </div>
+
+        {% if my_dishes %}
+            <div class="dish-grid">
+                {% for dish in my_dishes %}
+                    {% include "partials/dish_card.html" %}
+                {% endfor %}
+                <a class="dish-card dish-card--add" href="{% url 'core:dish_add' %}">
+                    <span class="dish-card--add__icon">+</span>
+                    <span>Добавить блюдо</span>
+                </a>
+            </div>
+            {% if dishes_total > 6 %}
+                <div class="section__more">
+                    <a class="btn btn--primary" href="{% url 'core:my_dishes' %}">
+                        Все мои блюда ({{ dishes_total }})
+                    </a>
+                </div>
+            {% endif %}
+        {% else %}
+            <div class="empty-state">
+                <p>У вас пока нет своих блюд.</p>
+                <a class="btn btn--accent" href="{% url 'core:dish_add' %}">Добавить первое блюдо</a>
+            </div>
+        {% endif %}
+    </div>
+</section>
+{% endblock %}
