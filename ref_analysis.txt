@@ -1,0 +1,36 @@
+STYLE Normal: font=None size=None bold=None align=None ls=None first=None before=None after=None
+STYLE Heading 1: font=None size=254000 bold=None align=None ls=None first=None before=228600 after=50800
+STYLE Heading 2: font=None size=203200 bold=None align=None ls=None first=None before=101600 after=50800
+STYLE Heading 3: font=None size=177800 bold=None align=None ls=None first=None before=101600 after=50800
+STYLE Plain Text: font=Courier New size=None bold=None align=None ls=1.0 first=None before=None after=0
+num tables 13
+TABLE 0 rows=4 cols=7 style=Normal Table header=['Проект выполнил', 'ПРИ-О-23/1', '', '', '', 'Шемырева Е.М.', '']
+TABLE 1 rows=8 cols=2 style=Table Grid header=['Термин', 'Определение']
+TABLE 2 rows=3 cols=2 style=Table Grid header=['Принцип', 'Проявление в «S']
+TABLE 3 rows=3 cols=2 style=Table Grid header=['L (Liskov Subst', 'Любой потомок B']
+TABLE 4 rows=2 cols=3 style=Table Grid header=['Слой', 'Состав', 'Назначение']
+TABLE 5 rows=5 cols=3 style=Table Grid header=['Веб-приложение', 'app.py, маршрут', 'Приём запросов,']
+TABLE 6 rows=8 cols=3 style=Table Grid header=['Поле', 'Тип', 'Назначение']
+TABLE 7 rows=6 cols=3 style=Table Grid header=['Поле', 'Тип', 'Назначение']
+TABLE 8 rows=4 cols=2 style=Table Grid header=['Компонент', 'Назначение']
+TABLE 9 rows=2 cols=2 style=Table Grid header=['Ollama + модель', 'Интеллектуальны']
+TABLE 10 rows=3 cols=2 style=Table Grid header=['Поле / кнопка', 'Описание']
+TABLE 11 rows=3 cols=2 style=Table Grid header=['Состав', 'Текст INCI (чер']
+TABLE 12 rows=6 cols=3 style=Table Grid header=['Сообщение', 'Причина', 'Что сделать']
+CAP 109 style=Normal align=JUSTIFY (3) font=Times New Roman size=177800 bold=None | Таблица 1.1 - Словарь основных понятий предметной области
+CAP 116 style=Normal align=CENTER (1) font=Times New Roman size=165100 bold=True | Рисунок 1.1 - Макет пользовательского интерфейса главной стр
+CAP 123 style=Normal align=CENTER (1) font=Times New Roman size=165100 bold=True | Рисунок 1.2 - Макет пользовательского интерфейса страницы ан
+CAP 139 style=Normal align=JUSTIFY (3) font=Times New Roman size=177800 bold=None | Таблица 1.2 - Логические слои архитектуры приложения «Skin S
+CAP 149 style=Normal align=CENTER (1) font=Times New Roman size=165100 bold=True | Диаграмма 1.1 - Иерархия классов модулей анализа и OCR
+CAP 177 style=Normal align=JUSTIFY (3) font=Times New Roman size=177800 bold=None | Таблица 2.1 - Поля таблицы products
+CAP 193 style=Normal align=CENTER (1) font=Times New Roman size=165100 bold=True | Диаграмма 2.1 - Диаграмма классов веб-сайта «Skin Safe», пос
+CAP 207 style=Normal align=CENTER (1) font=Times New Roman size=165100 bold=True | Диаграмма 2.2 - Диаграмма последовательностей [18], построен
+CAP 229 style=Normal align=CENTER (1) font=Times New Roman size=165100 bold=True | Диаграмма 2.3 - ER-диаграмма базы данных «Skin Safe», постро
+CAP 235 style=Normal align=None font=Times New Roman size=177800 bold=None | Таблица 2.2 - Поля таблицы products
+CAP 240 style=Normal align=JUSTIFY (3) font=Times New Roman size=177800 bold=None | Таблица 2.3 - Поля таблицы analysis_history
+CAP 378 style=Normal align=CENTER (1) font=Times New Roman size=165100 bold=True | Рисунок 3.1 - Главная страница сайта «Skin Safe»
+CAP 407 style=Normal align=CENTER (1) font=Times New Roman size=165100 bold=True | Рисунок 3.4 - Загрузка фотографии этикетки на главной страни
+CAP 410 style=Normal align=CENTER (1) font=Times New Roman size=165100 bold=True | Рисунок 3.5 - Распознавание состава с фотографии (заполненно
+CAP 459 style=Normal align=None font=Times New Roman size=177800 bold=None | Таблица 2.1 - Состав программно-аппаратного комплекса веб-са
+CAP 539 style=Normal align=None font=Times New Roman size=177800 bold=None | Таблица 5.1 - Элементы главной страницы и назначение полей ф
+CAP 587 style=Normal align=None font=Times New Roman size=177800 bold=None | Таблица 5.2 - Сообщения об ошибках, возможные причины и дейс

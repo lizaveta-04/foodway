@@ -107,10 +107,19 @@ img { max-width: 100%; display: block; }
 }
 
 .site-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
     font-family: var(--font-head);
     font-weight: 700;
     font-size: 22px;
     color: #fff;
+}
+.site-logo__img {
+    height: 28px;
+    width: auto;
+    display: block;
+    border-radius: 8px;
 }
 .site-logo:hover { text-decoration: none; }
 
@@ -144,7 +153,9 @@ img { max-width: 100%; display: block; }
 
 /* Hero главной (doc/06 §8.1) */
 .hero {
-    background: linear-gradient(rgba(27, 94, 32, .55), rgba(27, 94, 32, .55));
+    background:
+        linear-gradient(rgba(27, 94, 32, .55), rgba(27, 94, 32, .55)),
+        url("../images/hero.jpg");
     background-size: cover;
     background-position: center;
     color: #fff;

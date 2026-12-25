@@ -1,0 +1,128 @@
+{
+  "score": 58,
+  "band": "рерайт",
+  "penalties": [
+    {
+      "reason": "хард-баны (фразы): 2",
+      "points": -24
+    },
+    {
+      "reason": "обвязка чата: 1 след",
+      "points": -10
+    },
+    {
+      "reason": "номинальность (сущ./глаг.=4.94, цель ≤2.5)",
+      "points": -8
+    }
+  ],
+  "notes": [],
+  "genre": "academic",
+  "readiness": [],
+  "words": 6993,
+  "hard_bans": [
+    {
+      "category": "HARD BAN",
+      "name": "Не только X, но и Y",
+      "count": 1,
+      "positions": [
+        5206
+      ]
+    },
+    {
+      "category": "HARD BAN",
+      "name": "от X до Y (ложный диапазон)",
+      "count": 1,
+      "positions": [
+        53742
+      ]
+    }
+  ],
+  "hard_ban_count": 2,
+  "markers": [
+    {
+      "category": "Раздувание",
+      "name": "ключев",
+      "count": 6,
+      "positions": [
+        1195,
+        15951,
+        16896,
+        19913,
+        25689,
+        55259
+      ]
+    },
+    {
+      "category": "Параллелизмы",
+      "name": "не только",
+      "count": 1,
+      "positions": [
+        5206
+      ]
+    },
+    {
+      "category": "Обвязка чата",
+      "name": "жирный подзаголовок **…**",
+      "count": 11,
+      "positions": [
+        513,
+        41475,
+        44708,
+        51182,
+        52397,
+        52954,
+        53155,
+        53366,
+        53765,
+        58824,
+        59120
+      ]
+    }
+  ],
+  "marker_count": 18,
+  "muted_by_genre": {
+    "hard_bans": 3,
+    "markers": 10
+  },
+  "rhythm": {
+    "sentences": 504,
+    "words": 6993,
+    "mean_len": 13.9,
+    "stdev_len": 17.7,
+    "cv_len": 1.276,
+    "min_len": 1,
+    "max_len": 224,
+    "short_share": 0.177,
+    "long_share": 0.095,
+    "em_dash": 196,
+    "ellipsis": 73,
+    "parentheses": 233,
+    "questions": 0,
+    "staccato_runs": 0,
+    "staccato_max": 0
+  },
+  "morph": {
+    "nouns": 3139,
+    "verbs": 635,
+    "noun_verb_ratio": 4.94,
+    "nominalizations": 547,
+    "tokens": 5583
+  },
+  "structure": {
+    "paragraphs": 319,
+    "para_mean_sent": 2.1,
+    "para_cv": 2.046,
+    "list_items": 205,
+    "listicle_share": 0.306,
+    "title_case_headings": 12,
+    "truncated_ending": false
+  },
+  "lexical": {
+    "tokens": 5583,
+    "mattr": 0.8512422360248447
+  },
+  "repeats": {
+    "tokens": 600,
+    "phrases": []
+  }
+}

@@ -1,0 +1,76 @@
+=== TITLE PARAGRAPHS 0-25 ===
+0 align=RIGHT (2) style=Plain Text bold=None size=None | '\t'
+1 align=CENTER (1) style=Plain Text bold=None size=None | ''
+2 align=CENTER (1) style=Plain Text bold=True size=177800 | 'Министерство науки и высшего образования РФ'
+3 align=CENTER (1) style=Plain Text bold=True size=177800 | 'Ульяновский государственный университет'
+4 align=None style=Plain Text bold=None size=None | ''
+5 align=None style=Plain Text bold=None size=None | ''
+6 align=None style=Plain Text bold=True size=177800 | 'Факультет Математики, Информационных и Авиационных технологий'
+7 align=None style=Plain Text bold=True size=177800 | 'Кафедра Информационных технологий'
+8 align=None style=Plain Text bold=None size=None | ''
+9 align=CENTER (1) style=Plain Text bold=True size=177800 | 'КУРСОВАЯ РАБОТА'
+10 align=CENTER (1) style=Plain Text bold=True size=177800 | 'по дисциплине «Объектно-ориентированное программирование»'
+11 align=None style=Plain Text bold=None size=None | ''
+12 align=CENTER (1) style=Plain Text bold=None size=177800 | 'Разработка сайта для анализа состава косметических средств “Skin Safe” на объектно-ориентированном языке Python'
+13 align=CENTER (1) style=Plain Text bold=None size=None | '(название темы)'
+14 align=None style=Plain Text bold=None size=None | ''
+15 align=CENTER (1) style=Normal bold=None size=177800 | 'Прикладная информатика - 09.03.03'
+16 align=CENTER (1) style=Plain Text bold=None size=None | '(наименование и номер специальности(направления))'
+17 align=None style=Plain Text bold=None size=None | ''
+18 align=None style=Plain Text bold=None size=None | ''
+19 align=RIGHT (2) style=Plain Text bold=None size=None | ''
+20 align=RIGHT (2) style=Plain Text bold=None size=None | '______________\t'
+21 align=RIGHT (2) style=Plain Text bold=None size=None | 'оценка\t\t'
+22 align=None style=Plain Text bold=None size=None | ''
+23 align=CENTER (1) style=Plain Text bold=None size=177800 | 'У Л Ь Я Н О В С К'
+24 align=CENTER (1) style=Plain Text bold=None size=177800 | '2026 г.'
+25 align=JUSTIFY (3) style=Normal bold=None size=None | ''
+=== TABLE 0 ===
+style=Normal Table rows=4 cols=7
+  row0: ['Проект выполнил студент', 'ПРИ-О-23/1', '', '', '', 'Шемырева Е.М.', '']
+  row1: ['', 'группа\t', '', 'подпись, дата\t', '', 'Ф.И.О', '']
+  row2: ['Научный руководитель', 'Доцент, к.ф - м.н.', '', '', '', 'Шевченко Т.В.', '']
+  row3: ['', 'должность', '', 'подпись, дата\t', '', 'Ф.И.О', '']
+=== PAGE BREAKS ===
+=== HEADING LIST ===
+Heading 1 | ВВЕДЕНИЕ
+Heading 1 | Глава 1. АНАЛИЗ ПРЕДМЕТНОЙ ОБЛАСТИ И ОСНОВ ОБЪЕКТНО-ОРИЕНТИРОВАННОГО П
+Heading 2 | 1.1. Особенности анализа состава косметических средств и требования к 
+Heading 3 | 1.1.1. Специфика предметной области
+Heading 3 | 1.1.2. Типовые задачи пользователя
+Heading 3 | 1.1.3. Функциональные требования к веб-сайту «Skin Safe»
+Heading 3 | 1.1.4. Нефункциональные требования к веб-сайту          «Skin Safe»
+Heading 3 | 1.1.5. Словарь основных понятий предметной области
+Heading 3 | 
+Heading 3 | 1.1.6. Макет пользовательского интерфейса
+Heading 2 | 1.2. Применение принципов ООП и паттернов проектирования в проекте    
+Heading 3 | 1.2.1. Ключевые принципы ООП в контексте сайта          «Skin Safe»
+Heading 3 | 1.2.2. Паттерны проектирования, использованные в проекте
+Heading 3 | 1.2.3. Соответствие принципам SOLID
+Heading 2 | Выводы по первой главе
+Heading 1 | Глава 2. ПРОЕКТИРОВАНИЕ ОБЪЕКТНО-ОРИЕНТИРОВАННОЙ АРХИТЕКТУРЫ САЙТА SKI
+Heading 2 | 2.1. Структура приложения, UML-модели и взаимодействие классов
+Heading 3 | 2.1.1. Общая архитектура приложения
+Heading 3 | 2.1.2. UML-диаграмма классов
+Heading 3 | 2.1.3. Взаимодействие компонентов: диаграмма последовательностей
+Heading 3 | 2.1.4. Проектные решения при взаимодействии классов
+Heading 2 | 2.2. Проектирование базы данных и модуля хранения результатов анализа
+Heading 3 | 2.2.1. Концептуальная модель (ER-диаграмма)
+Heading 3 | Логическая структура таблиц
+Heading 2 | Выводы по второй главе
+Heading 1 | Глава 3. РЕАЛИЗАЦИЯ САЙТА SKIN SAFE И СЦЕНАРИИ РАБОТЫ
+Heading 2 | 3.1. Реализация серверной части на Python (модули анализа, OCR и работ
+Heading 3 | 3.1.1. Инициализация приложения
+Heading 3 | 3.1.2. Реализация модуля DatabaseManager
+Heading 3 | 3.1.3. Реализация модуля OllamaAnalyzer
+Heading 3 | 3.1.4. Реализация модуля TesseractOCRReader
+Heading 3 | 3.1.5. Реализация маршрутов Flask
+Heading 3 | 3.1.6. Обработка ошибок и согласованность с проектированием
+Heading 2 | 3.2. Реализация веб-интерфейса и основных пользовательских сценариев
+Heading 3 | 3.2.1. Главная страница
+Heading 3 | 3.2.2. Страница результатов анализа
+Heading 3 | 3.2.3. Сценарии работы пользователя
+Heading 2 | Выводы по третьей главе
+Heading 1 | ЗАКЛЮЧЕНИЕ
+Heading 1 | МАНУАЛ ПОЛЬЗОВАТЕЛЯ ПО САЙТУ                               «SKIN SAFE»
+Heading 1 | СПИСОК ИСПОЛЬЗОВАННОЙ ЛИТЕРАТУРЫ
